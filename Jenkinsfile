@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = "BHARGAV3005/python-docker-app"
+        IMAGE_NAME = "bhargav3005/python-docker-app"
     }
 
     stages {
